@@ -1,0 +1,44 @@
+.crop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar {
+  transition: width 1s ease-in-out;
+}
+
+.feature-card:hover {
+  background: linear-gradient(145deg, #4CAF50, #8BC34A);
+  color: white;
+}
+
+.feature-card:hover i {
+  color: white !important;
+}
+
+.tab-active {
+  border-bottom: 3px solid #4CAF50;
+  color: #2E7D32;
+  font-weight: 600;
+}
+
+.scan-animation {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(76, 175, 80, 0);
+  }
+
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+  }
+}
